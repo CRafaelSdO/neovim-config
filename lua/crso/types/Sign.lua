@@ -11,9 +11,9 @@ class.priority = 0
 class.hl_group = ""
 class.text = " "
 
----@param priority? number Priodidade
----@param hl_group? string Grupo de realce
----@param text? string Texto renderizado
+---@param priority? number Priority
+---@param hl_group? string Highlight group
+---@param text? string Rendered text
 function class:init(priority, hl_group, text)
     self.priority = priority or self.priority
     self.hl_group = hl_group or self.hl_group

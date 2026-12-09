@@ -94,7 +94,7 @@ function class:__tostring()
 
     local address = tostring(self):match("^table: (.*)")
 
-    setmetatable(self, metatable) -- Devolve a metatabela
+    setmetatable(self, metatable) -- Returns the metatable
 
     return self.className .. "@" .. address
 end

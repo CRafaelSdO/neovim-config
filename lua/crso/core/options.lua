@@ -1,35 +1,35 @@
 local g = vim.g
 local opt = vim.opt
 
--- Leader global e local
+-- Local and global Leader
 g.mapleader = " "
 g.maplocalleader = "\\"
 
--- Otimização
+-- Optimization
 g.loaded_node_provider = 0
 g.loaded_perl_provider = 0
 g.loaded_python3_provider = 0
 g.loaded_ruby_provider = 0
 
--- Comportamento
+-- Behavior
 opt.shortmess:append("sI")
 opt.undofile = true
 opt.updatetime = 250
 opt.timeout = false
 opt.clipboard = "unnamedplus"
 
--- Patch do Clipboard para o WSL
+-- Clipboard patch for WSL
 require("crso.utils.wsl-clipboard")
 
--- Busca
+-- Search
 opt.ignorecase = true
 opt.smartcase = true
 
--- Navegação
+-- Navigation
 opt.mouse = "a"
 opt.whichwrap:append("<>[]hlb")
 
--- Indentação e Espaçamento
+-- Indentation and Spacing
 opt.shiftwidth = 4
 opt.tabstop = 4
 opt.softtabstop = 4

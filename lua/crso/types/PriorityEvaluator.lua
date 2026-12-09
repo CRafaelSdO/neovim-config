@@ -7,9 +7,9 @@ local Obj = require("crso.types.Obj")
 ---@overload fun(prefix: string, priority_list: string[], custom_calc?: fun(type: string, manager: PriorityEvaluator): number): PriorityEvaluator
 local class = Obj:extend("PriorityEvaluator")
 
----@param prefix string O prefixo puro (ex: "GitSigns" ou "DiagnosticSign")
----@param priority_list string[] Lista de prioridades da menor para a maior
----@param custom_calc? fun(type: string, manager: PriorityEvaluator): number Função opcional para cálculo de priorodade personalizado
+---@param prefix string The pure prefix (ex: "GitSigns" or "DiagnosticSign")
+---@param priority_list string[] List of priorities, from lowest to highest
+---@param custom_calc? fun(type: string, manager: PriorityEvaluator): number Optional function for custom priority calculation
 function class:init(prefix, priority_list, custom_calc)
     self.prefix = prefix or ""
     self.priorities = {}

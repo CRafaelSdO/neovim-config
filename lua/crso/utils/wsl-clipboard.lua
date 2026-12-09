@@ -1,4 +1,4 @@
--- Configuração do Clipboard para sincronização com o sistema quando no WSL
+-- Configuring the clipboard for synchronization with the system when using WSL
 vim.g.clipboard = {
     name = "WSL-Clipboard",
 

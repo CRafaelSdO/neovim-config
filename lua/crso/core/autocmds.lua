@@ -1,6 +1,7 @@
 local augroup = vim.api.nvim_create_augroup
 local autocmd = vim.api.nvim_create_autocmd
 
+-- Highlight after yank
 autocmd("TextYankPost", {
     group = augroup("yank_highlight", { clear = true }),
 
@@ -12,6 +13,7 @@ autocmd("TextYankPost", {
     end,
 })
 
+-- Fix for linter execution
 autocmd({ "BufWritePost", "InsertLeave" }, {
     group = augroup("lint", { clear = true }),
 

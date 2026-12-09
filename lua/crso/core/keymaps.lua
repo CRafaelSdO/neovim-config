@@ -58,7 +58,7 @@ set("n", "<S-h>", "<cmd>BufferLineCyclePrev<cr>", "Buffers: Previous buffer")
 set("n", "<S-l>", "<cmd>BufferLineCycleNext<cr>", "Buffers: Next buffer")
 
 -------------------------------------------------------------------------------
--- NAVEGAÇÃO NO MODO DE INSEÇÃO
+-- NAVIGATION IN INSPECTION MODE
 -------------------------------------------------------------------------------
 set("i", "<C-h>", "<Left>", "Mover para a esquerda")
 set("i", "<C-j>", "<Down>", "Mover para baixo")
@@ -72,7 +72,7 @@ set("i", "<C-a>", "<Home>", "Ir para o início da linha")
 set("i", "<C-d>", "<End>", "Ir para o final da linha")
 
 -------------------------------------------------------------------------------
--- SISTEMA
+-- SYSTEM
 -------------------------------------------------------------------------------
 set("n", "<C-s>", "<cmd>w<cr>", "System: Save file")
 set("n", "<M-s>", "<cmd>wa<cr>", "System: Save all files")
