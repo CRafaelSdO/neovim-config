@@ -7,7 +7,7 @@ return {
         build = ":TSUpdate",
 
         opts = {
-            ensure_installed = require("crso.meta.stack"):parsers(),
+            ensure_installed = require("crso.meta.stacks"):parsers(),
             sync_install = false,
             auto_install = true,
         },
