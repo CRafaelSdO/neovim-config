@@ -87,6 +87,8 @@ if ok and type(_local) == "table" then
         for lsp, opts in pairs(_local.lsps_opts) do
             if type(opts) == "table" then
                 M._lsps_opts[lsp] = vim.tbl_deep_extend("force", M._lsps_opts[lsp] or {}, opts)
+            elseif type(opts) == "function" then
+                M._lsps_opts[lsp] = opts
             else
                 vim.notify(string.format("Invalid opts for LSP '%s', ignoring...", lsp), vim.log.levels.WARN)
             end
