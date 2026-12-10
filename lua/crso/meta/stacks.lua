@@ -50,7 +50,7 @@ local function is_non_empty_list(value)
     return type(value) == "table" and #value > 0
 end
 
-local ok, _local = pcall(require, "local_stacks")
+local ok, _local = pcall(require, "crso.meta.local_stacks")
 
 if ok and type(_local) == "table" then
     if type(_local.stacks) == "table" then
